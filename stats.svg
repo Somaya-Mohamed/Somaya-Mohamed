@@ -1,32 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 130" width="1000" height="130" role="img" aria-label="6+ months experience, 4+ projects, 170+ API endpoints, 4 certifications">
-  <g font-family="Arial, Helvetica, sans-serif">
-    <g transform="rotate(-1.5 125 60)">
-      <rect x="20" y="22" width="220" height="92" rx="16" fill="#2E2128"/>
-      <rect x="14" y="16" width="220" height="92" rx="16" fill="#EFE4C3" stroke="#6F4F5C" stroke-width="3"/>
-      <text x="34" y="68" font-family="Georgia, serif" font-weight="700" font-size="42" fill="#2E2128">6+</text>
-      <text x="100" y="58" font-size="13" font-weight="600" fill="#634E58">Months of professional</text>
-      <text x="100" y="76" font-size="13" font-weight="600" fill="#634E58">experience</text>
+<svg width="1180" height="140" viewBox="0 0 1180 140" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1180" height="140" fill="#211A1E"/>
+  
+    <g transform="translate(0,0)">
+      <rect width="280" height="140" rx="16" fill="#33272D" stroke="#4A3B42"/>
+      <rect x="0" y="0" width="6" height="140" rx="3" fill="#D9BE8B"/>
+      <text x="28" y="66" font-family="Verdana, Geneva, sans-serif" font-weight="700" font-size="40" fill="#F4ECEF">6+
+        <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.0s" fill="freeze"/>
+      </text>
+      <text x="28" y="98" font-family="Verdana, Geneva, sans-serif" font-size="15" fill="#8F7C85">Months of experience</text>
     </g>
-    <g transform="rotate(1.2 375 60)">
-      <rect x="270" y="22" width="220" height="92" rx="16" fill="#2E2128"/>
-      <rect x="264" y="16" width="220" height="92" rx="16" fill="#D5E5DA" stroke="#6F4F5C" stroke-width="3"/>
-      <text x="284" y="68" font-family="Georgia, serif" font-weight="700" font-size="42" fill="#2E2128">4+</text>
-      <text x="350" y="58" font-size="13" font-weight="600" fill="#634E58">Backend projects</text>
-      <text x="350" y="76" font-size="13" font-weight="600" fill="#634E58">shipped</text>
+    <g transform="translate(300,0)">
+      <rect width="280" height="140" rx="16" fill="#33272D" stroke="#4A3B42"/>
+      <rect x="0" y="0" width="6" height="140" rx="3" fill="#8BC7A8"/>
+      <text x="28" y="66" font-family="Verdana, Geneva, sans-serif" font-weight="700" font-size="40" fill="#F4ECEF">4+
+        <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/>
+      </text>
+      <text x="28" y="98" font-family="Verdana, Geneva, sans-serif" font-size="15" fill="#8F7C85">Backend projects shipped</text>
     </g>
-    <g transform="rotate(-.8 625 60)">
-      <rect x="520" y="22" width="220" height="92" rx="16" fill="#2E2128"/>
-      <rect x="514" y="16" width="220" height="92" rx="16" fill="#EED9CB" stroke="#6F4F5C" stroke-width="3"/>
-      <text x="534" y="68" font-family="Georgia, serif" font-weight="700" font-size="42" fill="#2E2128">170+</text>
-      <text x="636" y="58" font-size="13" font-weight="600" fill="#634E58">API endpoints</text>
-      <text x="636" y="76" font-size="13" font-weight="600" fill="#634E58">built</text>
+    <g transform="translate(600,0)">
+      <rect width="280" height="140" rx="16" fill="#33272D" stroke="#4A3B42"/>
+      <rect x="0" y="0" width="6" height="140" rx="3" fill="#D9BE8B"/>
+      <text x="28" y="66" font-family="Verdana, Geneva, sans-serif" font-weight="700" font-size="40" fill="#F4ECEF">170+
+        <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.3s" fill="freeze"/>
+      </text>
+      <text x="28" y="98" font-family="Verdana, Geneva, sans-serif" font-size="15" fill="#8F7C85">API endpoints built</text>
     </g>
-    <g transform="rotate(1 875 60)">
-      <rect x="770" y="22" width="220" height="92" rx="16" fill="#2E2128"/>
-      <rect x="764" y="16" width="220" height="92" rx="16" fill="#D6E2EB" stroke="#6F4F5C" stroke-width="3"/>
-      <text x="784" y="68" font-family="Georgia, serif" font-weight="700" font-size="42" fill="#2E2128">4</text>
-      <text x="826" y="58" font-size="13" font-weight="600" fill="#634E58">Technical</text>
-      <text x="826" y="76" font-size="13" font-weight="600" fill="#634E58">certifications</text>
+    <g transform="translate(900,0)">
+      <rect width="280" height="140" rx="16" fill="#33272D" stroke="#4A3B42"/>
+      <rect x="0" y="0" width="6" height="140" rx="3" fill="#8FB6D8"/>
+      <text x="28" y="66" font-family="Verdana, Geneva, sans-serif" font-weight="700" font-size="40" fill="#F4ECEF">5
+        <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.44999999999999996s" fill="freeze"/>
+      </text>
+      <text x="28" y="98" font-family="Verdana, Geneva, sans-serif" font-size="15" fill="#8F7C85">Technical certifications</text>
     </g>
-  </g>
 </svg>

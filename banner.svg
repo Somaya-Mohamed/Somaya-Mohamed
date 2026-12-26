@@ -1,38 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Somaya Mohamed, Backend .NET Developer">
+<svg width="1200" height="280" viewBox="0 0 1200 280" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.2" fill="#E0CFD0"/>
-    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#211A1E"/>
+      <stop offset="100%" stop-color="#2A2025"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="280" rx="24"/></clipPath>
   </defs>
-  <rect x="2" y="2" width="996" height="296" rx="24" fill="#F8F3F1"/>
-  <rect x="2" y="2" width="996" height="296" rx="24" fill="url(#dots)"/>
-  <rect x="2" y="2" width="996" height="296" rx="24" fill="none" stroke="#6F4F5C" stroke-width="3"/>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
 
-  <!-- shapes -->
-  <path d="M700 252c8-14 14 14 22 0s14 14 22 0 14 14 22 0 14 14 22 0 14 14 18 0" fill="none" stroke="#6F4F5C" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- faint dot grid -->
+    <g opacity="0.25">
+      <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+        <circle cx="2" cy="2" r="1.4" fill="#4A3B42"/>
+      </pattern>
+      <rect width="1200" height="280" fill="url(#dots)"/>
+    </g>
 
-  <!-- badge -->
-  <circle cx="880" cy="170" r="60" fill="#8E4A65" stroke="#6F4F5C" stroke-width="3"/>
-  <circle cx="880" cy="170" r="48" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="3 6" opacity=".8">
-    <animateTransform attributeName="transform" type="rotate" from="0 880 170" to="360 880 170" dur="20s" repeatCount="indefinite"/>
-  </circle>
-  <text x="880" y="183" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="38" fill="#FFFFFF">SM</text>
+    <!-- floating accent circles, gently drifting -->
+    <circle cx="1040" cy="60" r="90" fill="#D88FA3" opacity="0.14">
+      <animate attributeName="cy" values="60;80;60" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1120" cy="210" r="60" fill="#8BC7A8" opacity="0.14">
+      <animate attributeName="cy" values="210;190;210" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="930" cy="220" r="34" fill="#8FB6D8" opacity="0.18">
+      <animate attributeName="cx" values="930;955;930" dur="5s" repeatCount="indefinite"/>
+    </circle>
 
-  <!-- availability chip -->
-  <rect x="60" y="48" width="262" height="36" rx="18" fill="#D5E5DA" stroke="#6F4F5C" stroke-width="2"/>
-  <circle cx="82" cy="66" r="5" fill="#397E5A">
-    <animate attributeName="opacity" values="1;.3;1" dur="1.8s" repeatCount="indefinite"/>
-  </circle>
-  <text x="96" y="71" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="14" fill="#2E2128">Available for opportunities</text>
+    <!-- a little traveling request dot + path, echoing the portfolio's request-flow diagram -->
+    <path id="bpath" d="M 860 150 L 940 150 L 940 100 L 1020 100" fill="none" stroke="#4A3B42" stroke-width="2" stroke-dasharray="4 6"/>
+    <circle r="5" fill="#D88FA3">
+      <animateMotion dur="3.2s" repeatCount="indefinite" path="M 860 150 L 940 150 L 940 100 L 1020 100"/>
+    </circle>
 
-  <!-- name -->
-  <text x="60" y="150" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="68" fill="#2E2128">Somaya Mohamed</text>
+    <!-- status chip -->
+    <g transform="translate(64,46)">
+      <rect width="230" height="34" rx="17" fill="#33272D" stroke="#4A3B42"/>
+      <circle cx="22" cy="17" r="5" fill="#8BC7A8">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="38" y="22" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#C9B5BE">available for opportunities</text>
+    </g>
 
-  <!-- role sticker -->
-  <g transform="rotate(-1.5 60 196)">
-    <rect x="60" y="172" width="296" height="42" rx="10" fill="#EFE4C3" stroke="#6F4F5C" stroke-width="2"/>
-    <text x="78" y="199" font-family="Consolas, 'Courier New', monospace" font-weight="700" font-size="20" fill="#2E2128">Backend .NET Developer</text>
+    <!-- name + role -->
+    <text x="64" y="140" font-family="Verdana, Geneva, sans-serif" font-weight="700" font-size="54" fill="#F4ECEF">Somaya Mohamed</text>
+    <text x="64" y="178" font-family="Consolas, 'Courier New', monospace" font-size="22" fill="#D88FA3">Backend .NET Developer</text>
+    <text x="64" y="214" font-family="Verdana, Geneva, sans-serif" font-size="16" fill="#8F7C85">C# · ASP.NET Core · SQL Server · Clean Architecture · REST APIs</text>
+
+    <!-- blinking cursor -->
+    <rect x="610" y="198" width="10" height="20" fill="#D88FA3">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
   </g>
-
-  <text x="60" y="256" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#634E58">Reliable APIs and backend systems with ASP.NET Core, C# and SQL Server.</text>
 </svg>

@@ -1,12 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" width="340" height="250" role="img" aria-label="Waneesy, educational platform for children, 70+ API endpoints">
-  <rect x="16" y="16" width="316" height="222" rx="18" fill="#2E2128"/>
-  <rect x="8" y="8" width="316" height="222" rx="18" fill="#EFE4C3" stroke="#6F4F5C" stroke-width="3"/>
-  <rect x="26" y="26" width="208" height="28" rx="14" fill="#F8F3F1" stroke="#6F4F5C" stroke-width="2"/>
-  <text x="40" y="45" font-family="Consolas, 'Courier New', monospace" font-weight="700" font-size="12" fill="#2E2128">Graduation Project · 2026</text>
-  <text x="26" y="92" font-family="Georgia, serif" font-weight="700" font-size="30" fill="#2E2128">Waneesy</text>
-  <text x="26" y="116" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#634E58">Interactive educational platform</text>
-  <text x="26" y="134" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#634E58">for children, with AI-driven content.</text>
-  <text x="26" y="188" font-family="Georgia, serif" font-weight="700" font-size="44" fill="#8E4A65">70+</text>
-  <text x="112" y="182" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="13" fill="#2E2128">API endpoints</text>
-  <text x="26" y="214" font-family="Consolas, 'Courier New', monospace" font-size="11.5" fill="#634E58">ASP.NET Core · EF Core · SQL Server</text>
+<svg width="760" height="220" viewBox="0 0 760 220" xmlns="http://www.w3.org/2000/svg">
+  <defs><clipPath id="clip"><rect width="760" height="220" rx="18"/></clipPath></defs>
+  <g clip-path="url(#clip)">
+    <rect width="760" height="220" fill="#33272D" stroke="#4A3B42"/>
+    <rect width="760" height="10" fill="#D88FA3"/>
+    <circle cx="720" cy="40" r="46" fill="#D88FA3" opacity="0.14">
+      <animate attributeName="r" values="46;54;46" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="30" y="52" font-family="Verdana, Geneva, sans-serif" font-weight="700" font-size="22" fill="#F4ECEF">Waneesy</text>
+    <text x="30" y="76" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#D88FA3">Interactive educational platform for children · Graduation Project</text>
+    <text x="30" y="108" font-family="Verdana, Geneva, sans-serif" font-size="14" fill="#C9B5BE">• 70+ API endpoints for learning activities and progress tracking</text><text x="30" y="132" font-family="Verdana, Geneva, sans-serif" font-size="14" fill="#C9B5BE">• AI-powered photo-to-cartoon feature for kids</text><text x="30" y="156" font-family="Verdana, Geneva, sans-serif" font-size="14" fill="#C9B5BE">• Clean Architecture + Entity Framework Core</text>
+    <rect x="30" y="176" width="112" height="26" rx="13" fill="#281A20"/><text x="86.0" y="194" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C9B5BE">ASP.NET Core</text><rect x="152" y="176" width="72" height="26" rx="13" fill="#281A20"/><text x="188.0" y="194" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C9B5BE">EF Core</text><rect x="234" y="176" width="128" height="26" rx="13" fill="#281A20"/><text x="298.0" y="194" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#C9B5BE">AI Integration</text>
+  </g>
 </svg>
