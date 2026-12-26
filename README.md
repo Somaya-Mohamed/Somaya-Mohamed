@@ -1,73 +1,75 @@
 <div align="center">
-  <img src="./banner.svg" alt="Somaya Mohamed, Backend .NET Developer" width="100%" />
-  <img src="./ticker.svg" alt="C#, ASP.NET Core, SQL Server, EF Core, REST APIs, Clean Architecture, JWT" width="100%" />
+
+![banner](./banner.svg)
+
+[![Download CV](https://img.shields.io/badge/Download-CV-D88FA3?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/13EmapTT6m4tXmksVzVbQocvIqv2pxplP/view?usp=drive_link)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-somaya--mohamed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/somaya-mohamed)
+[![Email](https://img.shields.io/badge/Email-somaya.m.mohamed1%40gmail.com-8BC7A8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:somaya.m.mohamed1@gmail.com)
+
+![ticker](./ticker.svg)
+
 </div>
+
+### `GET /about`
+
+I'm a Backend .NET Developer who likes turning messy, real-world requirements into clean, reliable systems. Most of my hands-on experience comes from working inside **4S Plus**, an automotive ERP platform serving 20+ companies — analyzing business workflows, talking directly to clients, and designing/building the backend of an integrated ticketing system from the ground up. Outside of work, I ship backend-heavy side projects end to end, from database design to deployed APIs.
+
+<div align="center">
+
+![card](./card.svg)
+
+</div>
+
+### `GET /stack`
+
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+
+### `GET /snapshot`
+
+![stats](./stats.svg)
+
+### `GET /how-i-build`
+
+Every endpoint I write goes through the same layers — it keeps the code easy to maintain and change as projects grow.
+
+![flow](./flow.svg)
+
+### `GET /projects`
+
+<div align="center">
+
+![Waneesy](./project-waneesy.svg)
+
+[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Somaya-Mohamed/GP-Waneesy-Backend)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-D88FA3?style=flat-square&logo=vercel&logoColor=white)](https://motherdashboard.vercel.app/login)
 
 <br/>
 
-<img align="right" src="./card.svg" alt="GET /somaya-mohamed 200 OK" width="46%" />
+![Masaq](./project-masaq.svg)
 
-### 👋 Hi, I'm Somaya
+[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Somaya-Mohamed/Masaq_DEPI)
+<!-- [![Live Demo](https://img.shields.io/badge/Live_Demo-8BC7A8?style=flat-square&logo=netlify&logoColor=white)](https://masaaq.netlify.app/) -->
 
-Backend .NET developer who turns business requirements into clean, reliable APIs that are easy to read, maintain, and grow.
+<br/>
 
-- 🧩 **What I build:** RESTful APIs and backend systems with ASP.NET Core, C#, and SQL Server
-- 🧱 **How I build:** Clean Architecture, Dependency Injection, Repository Pattern, and Unit of Work
-- 🔐 **Security & data:** JWT authentication, role-based authorization, and well-designed relational databases with EF Core
-- 🔍 **How I work:** I start from the business problem, break it down, and ship a practical solution
-- 🎓 B.Sc. Computer Science &amp; IT, Tanta University (2026) · 📍 Tanta, Egypt
+![Yodneen](./project-yodneen.svg)
 
-[![CV](https://img.shields.io/badge/Download%20CV-8E4A65?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/13EmapTT6m4tXmksVzVbQocvIqv2pxplP/view?usp=drive_link)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2E2128?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/somaya-mohamed)
-[![Email](https://img.shields.io/badge/Email-2E2128?style=for-the-badge&logo=gmail&logoColor=white)](mailto:somaya.m.mohamed1@gmail.com)
-
-<br clear="right"/>
-
-<div align="center">
-  <img src="./stats.svg" alt="6+ months, 4+ projects, 170+ endpoints, 4 certifications" width="100%" />
-</div>
-
-## 🛠️ Stack
-
-![C#](https://img.shields.io/badge/C%23-8E4A65?style=for-the-badge&logo=csharp&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-8E4A65?style=for-the-badge&logo=dotnet&logoColor=white)
-![EF Core](https://img.shields.io/badge/EF%20Core-8E4A65?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-6F4F5C?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-6F4F5C?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-6F4F5C?style=for-the-badge&logo=swagger&logoColor=white)
-![Git](https://img.shields.io/badge/Git-2E2128?style=for-the-badge&logo=git&logoColor=white)
-![Python](https://img.shields.io/badge/Python-2E2128?style=for-the-badge&logo=python&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-2E2128?style=for-the-badge&logo=figma&logoColor=white)
-
-## 🧱 How I structure backends
-
-<div align="center">
-  <img src="./flow.svg" alt="Client to Controller to Service to Repository/UoW to SQL Server" width="100%" />
-</div>
-
-
-## 🚀 Projects
-
-<p align="center">
-  <a href="https://github.com/Somaya-Mohamed/GP-Waneesy-Backend"><img src="./project-waneesy.svg" alt="Waneesy" width="32%" /></a>
-  <a href="https://github.com/Somaya-Mohamed/Masaq_DEPI"><img src="./project-masaq.svg" alt="Masaq" width="32%" /></a>
-  <a href="https://github.com/Somaya-Mohamed/yodneen-clothes-store-api"><img src="./project-yodneen.svg" alt="Yodneen" width="32%" /></a>
-</p>
-
-<p align="center">
-  <b>Waneesy</b>: <a href="https://github.com/Somaya-Mohamed/GP-Waneesy-Backend">Code</a> · <a href="https://motherdashboard.vercel.app/login">Live Demo</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <b>Masaq</b>: <a href="https://github.com/Somaya-Mohamed/Masaq_DEPI">Code</a> · <a href="https://masaaq.netlify.app/">Live Demo</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <b>Yodneen</b>: <a href="https://github.com/Somaya-Mohamed/yodneen-clothes-store-api">Code</a> · <a href="https://my-store-project-834m.vercel.app/home">Live Demo</a>
-</p>
-
----
-
-<div align="center">
-
-**Let's build something reliable.** Open to backend .NET roles and freelance work.
-
-✉️ somaya.m.mohamed1@gmail.com
+[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Somaya-Mohamed/yodneen-clothes-store-api)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-8FB6D8?style=flat-square&logo=vercel&logoColor=white)](https://my-store-project-834m.vercel.app/home)
 
 </div>
+
+### `GET /contact`
+
+Open to backend .NET roles and freelance work — always happy to talk about APIs, clean architecture, or ERP systems.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-somaya.net-211A1E?style=for-the-badge)](https://somaya-mohamed.github.io/My-portfolio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/somaya-mohamed)
+[![Email](https://img.shields.io/badge/Email-Say_hi-8BC7A8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:somaya.m.mohamed1@gmail.com)
